@@ -1,0 +1,42 @@
+<h1>Welcome to Somoto's SysAdmin Test</h1>
+      <p>
+        The purpose of this test is to evaluate you capabilities to handle everyday needs of the dev team.
+        This test only assumes that you are fluent with linux (distro is not important).
+        Please feel free to use any resources you can find on the internet. You are expected to do so :)
+      </p>
+      <p>Expected time to complete the test: <code>2hrs</code></p>
+      
+      <h3>Ready to start?</h3>
+      <br/>
+      <h4>The Assignment:</h4>
+      <ul>
+        <li>Prepare a <code>docker</code> container with <code>django</code> application that is being served through <code>nginx</code> socket:
+        </li>
+
+      </ul>
+      <h4>Description</h4>
+      <p>
+        <code>django</code> is the most common Python web framework. It implements a web server within itself, out of the box. But, in order to gain more control on our and add another middleware logic, we want <code>nginx</code> to serve our <code>django</code> applications.
+      </p>
+      <p>
+        <code>docker</code> is a container system, and we use it to wrap linux systems with the application and the configuration, and this 
+      </p>
+      <h4>Guidelines</h4>
+      <p>
+        <ul>
+          <li>Pull the docker image <code>somoto/centos6</code></li>
+          <li>Install and setup <code>nginx</code> with <code>python</code> and <code>django</code></li>
+          <li>The final output of the main entry point of the <code>django</code> application should be testable via browser on your main machine</li>
+        </ul>
+      </p>
+      <h4>Done already?</h4>
+      <p>
+      Did you finish fast? Nice job!
+      Then here is a <u><i>bonus</i></u> task:
+      Install and connect a DB to the django app - any/all of the following choices:
+      <ul>
+         <li>MySQL</li>
+         <li>Mongo</li>
+         <li>Couchbase</li>
+      </ul>
+      </p>
